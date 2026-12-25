@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bandırma Peron: otobüs kalkış saatleri</title>
+<meta name="description" content="Bandırma otobüslerinin sıradaki kalkışları, 23 hattın saat tablosu, durakları, haritası ve iki nokta arasında nasıl gidileceği.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Bandırma Peron">
+<meta property="og:description" content="Bandırma otobüslerinin sıradaki kalkışları, saat tabloları ve haritası.">
+<meta property="og:locale" content="tr_TR">
+<script>try{const t=localStorage.getItem('peron-tema');if(t)document.documentElement.dataset.tema=t}catch{}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="menu" aria-label="Ana menü">
+  <a href="#" data-s="ana"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>Kalkışlar</a>
+  <a href="#rota" data-s="rota"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V9.5A3.5 3.5 0 0 1 8.5 6H19M15 2l4 4-4 4"/></svg>Nasıl giderim</a>
+  <a href="#harita" data-s="harita"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 6.5 5.5-2.5 6 2.5 5.5-2.5v13.5L15 20l-6-2.5L3.5 20zM9 4v13.5M15 6.5V20"/></svg>Harita</a>
+  <a href="#bilgi" data-s="bilgi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="M3.5 10h17M7 14.5h4"/></svg>Ücret, bilgi</a>
+</nav>
+<main id="sayfa" tabindex="-1"></main>
+<aside id="yan"><div id="mw"><div id="map" role="region" aria-label="Hat haritası"></div><div id="bolge"></div><div id="kart" hidden></div><button id="ben" class="kare" aria-label="Konumumu göster"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 2.5V6M12 18v3.5M2.5 12H6M18 12h3.5"/></svg></button><button id="kapat" class="kare" aria-label="Haritayı kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><button id="buyut">Haritayı aç</button></div></aside>
+<dialog id="cekmece" aria-label="Bölge seç"></dialog>
+<noscript>Bu sayfa için JavaScript gerekli.</noscript>
+<script src="data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
